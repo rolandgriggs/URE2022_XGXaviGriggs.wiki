@@ -9,7 +9,7 @@ Investigate if the number of databases updates impacts the availability of datab
 
 **Hypothesis** : The Majority of databases will have a medium number of updates.
 
-**Methods** : Number of databases with more than 5 updates and those with less than 5 updates.
+**Methods** : Number of databases with more than 5 updates, 5-2 updates and those with none.
 
 **Potential visualizations**: Column chart
 
